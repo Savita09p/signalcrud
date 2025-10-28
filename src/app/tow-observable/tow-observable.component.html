@@ -1,0 +1,9 @@
+<!-- <p>tow-observable works!</p> -->
+
+<div><input type="text" (input)="onQueryChange($event)"></div>
+
+<ul>
+    @for(result of results$ | async; track result){
+        <li>{{result}}</li>
+    }
+</ul>

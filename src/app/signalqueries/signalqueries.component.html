@@ -1,0 +1,11 @@
+<!-- <p>signalqueries works!</p> -->
+
+<!-- <div>
+    <ng-content></ng-content>
+</div> -->
+
+<div #required>
+    I am required
+</div>
+<div *ngIf="showElement()">I am optional</div>
+<button (click)="toggleElement()">Toggle optional element</button>
